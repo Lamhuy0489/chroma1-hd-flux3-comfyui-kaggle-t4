@@ -1,0 +1,25 @@
+{
+  "id": "huylmhuhu/chroma1-hd-flux3-comfyui-fastboot",
+  "title": "Chroma1-HD FLUX3 ComfyUI FastBoot",
+  "code_file": "chroma-flux3-fastboot.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "keywords": [
+    "gpu"
+  ],
+  "dataset_sources": [
+    "huylmhuhu/comfyui-gguf-t4-runtime-bin",
+    "huylmhuhu/flux3-klein-unet-vae-pack",
+    "huylmhuhu/flux3-klein-clip-pack",
+    "huylmhuhu/chroma1-hd-clip-vae-pack",
+    "huylmhuhu/chroma1-hd-unet-pack"
+  ],
+  "kernel_sources": [],
+  "competition_sources": [],
+  "model_sources": [],
+  "machine_shape": "NvidiaTeslaT4"
+}
